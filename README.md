@@ -1,6 +1,6 @@
 # [Swipe - One Page Bootstrap 5 Template for Mobile Applications](https://demo.themesberg.com/swipe/)
 
-![Swipe - Mobile App One Page Bootstrap 5 Template Thumbnail](https://themesberg.s3.us-east-2.amazonaws.com/public/products/swipe/swipe-thumbnail.jpg "Swipe - Mobile App One Page Bootstrap 5 Template Thumbnail")
+![Swipe - Mobile App One Page Bootstrap 5 Template Thumbnail](./src/assets/img/swipe-thumbnail.jpg "Swipe - Mobile App One Page Bootstrap 5 Template Thumbnail")
 
 Swipe is a simple and beautiful mobile application one page Bootstrap 5 Template that you can use to showcase your mobile application.
 
@@ -78,7 +78,7 @@ This will generate a folder `dist` which will have minified CSS, Html and Javasc
 
 At present, we officially aim to support the last two versions of the following browsers:
 
-<img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/chrome.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/firefox.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/edge.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/safari.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/opera.png" width="64" height="64">
+<img src="./.github/readme/browsers/chrome.png" width="64" height="64"> <img src="./.github/readme/browsers/firefox.png" width="64" height="64"> <img src="./.github/readme/browsers/edge.png" width="64" height="64"> <img src="./.github/readme/browsers/safari.png" width="64" height="64"> <img src="./.github/readme/browsers/opera.png" width="64" height="64">
 
 ## Resources
 - Demo: <http://demo.themesberg.com/swipe>
